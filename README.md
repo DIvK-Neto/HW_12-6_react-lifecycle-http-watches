@@ -1,6 +1,6 @@
 # Мировые часы (React + TypeScript)
 
-[![CI/CD](https://github.com/DIvK-Neto/HW_12-6_react-lifecycle-http-watches/actions/workflows/ci.yml/badge.svg)](https://github.com/DIvK-Neto/HW_12-6_react-lifecycle-http-watches/actions/workflows/ci.yml)
+[![CI/CD](https://github.com/DIvK-Neto/HW_12-6_react-lifecycle-http-watches/actions/workflows/web.yml/badge.svg)](https://github.com/DIvK-Neto/HW_12-6_react-lifecycle-http-watches/actions/workflows/web.yml)
 
 [Демо «Мировые часы»](https://DIvK-Neto.github.io/HW_12-6_react-lifecycle-http-watches/)
 
