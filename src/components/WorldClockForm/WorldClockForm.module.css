@@ -1,0 +1,17 @@
+.worldClockForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid var(--border-color, #ccc);
+    border-radius: 8px;
+    background-color: var(--card-bg, #fafafa);
+}
+
+.error {
+    color: var(--error-color, red);
+    font-size: 0.9rem;
+    margin-top: -5px;
+    margin-bottom: 10px;
+}
